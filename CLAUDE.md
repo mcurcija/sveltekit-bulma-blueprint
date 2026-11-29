@@ -40,4 +40,3 @@ SvelteKit + Svelte 5 (runes only: `$state`, `$derived`, `$effect`, `$props`, `{@
 
 ### Deployment
 - `svelte.config.js` uses `@sveltejs/adapter-auto`; `netlify.toml` builds with `pnpm run build` and publishes `build/`.
-- `.github/workflows/deploy-to-ionos.yaml` is a leftover IONOS Deploy Now workflow (only triggered via `workflow_dispatch`); the rest of the IONOS workflows were removed.

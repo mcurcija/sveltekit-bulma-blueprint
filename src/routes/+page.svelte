@@ -126,9 +126,9 @@
 
 <footer class="footer">
 	<div class="has-text-centered">
-		<a href="https://kit.svelte.dev">SvelteKit</a>
+		<a href="https://kit.svelte.dev" target="_blank" rel="noopener noreferrer">SvelteKit</a>
 		<span>|</span>
-		<a href="https://bulma.io">bulma.io</a>
+		<a href="https://bulma.io" target="_blank" rel="noopener noreferrer">bulma.io</a>
 	</div>
 </footer>
 
